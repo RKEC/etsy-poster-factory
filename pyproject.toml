@@ -1,0 +1,12 @@
+[project]
+version = "0.0.0"
+name = "Etsy AI Agent"
+description = "An AI run etsy store that takes user requests and fulfill orders alone"
+
+readme = "README.md"
+
+requires-python = ">= 3.8"
+
+authors = [
+  {name = "Richard Collins", email = "r.kieran.collins@gmail.com"}
+]
